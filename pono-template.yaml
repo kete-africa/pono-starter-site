@@ -1,0 +1,9 @@
+id: site
+category: presence
+name: { fr: Site vitrine, en: Showcase site }
+description:
+  fr: Pages, blog, formulaire de contact, référencement.
+  en: Pages, blog, contact form, search visibility.
+stack: [TanStack Start, Netlify]
+skills: [pono-basics, no-secrets, pono-stack, feature-architecture, impeccable, seo, emails, frontend-design, webapp-testing]
+needs: [hosting, analytics, emails]
