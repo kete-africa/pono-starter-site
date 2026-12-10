@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { createFileRoute } from '@tanstack/react-router';
 import { site } from '@/content';
-import { sendContact } from '@/server/contact';
+import { sendContact } from '@/features/contact/server';
 
 export const Route = createFileRoute('/contact')({
   head: () => ({ meta: [{ title: `${site.contact.title} — ${site.name}` }] }),
